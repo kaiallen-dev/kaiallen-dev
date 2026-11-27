@@ -57,7 +57,7 @@ A Games Development project completed as part of my Level 3 qualification.
 
 I used the project to develop my practical skills in game design and development and to demonstrate the development process from initial ideas through to a finished project.
 
-🔗 [View my Final Major Project](https://akimbo75ty.wixsite.com/finallyefempe)
+🔗🎮 [View my Lights Out Final Major Project on GitHub](https://github.com/kaiallen-dev/final-major-project)
 
 ---
 
@@ -65,7 +65,7 @@ I used the project to develop my practical skills in game design and development
 
 A collection of formative work demonstrating the development of my creative media and games development skills.
 
-🔗 [View my Formative Projects](https://akimbo75ty.wixsite.com/kaiallenthesecond/project-1)
+🎨 [View my Formative Games Development Projects on GitHub](https://github.com/kaiallen-dev/Formative-Projects-repository)
 
 ---
 
@@ -81,7 +81,7 @@ My responsibilities have included:
 - Supporting website presentation and usability
 - Carrying out basic technical troubleshooting
 
-🔗 [View Jellyfish Hair Salon](https://www.jellyfishlos.com/)
+🌐 [View my Website Management & Digital Content portfolio on GitHub](https://github.com/kaiallen-dev/website-management)
 
 ---
 
